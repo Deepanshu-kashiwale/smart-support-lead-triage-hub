@@ -96,7 +96,7 @@ function App() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <div className="brand"><div className="brand-mark"><MessageSquareText size={21} /></div><div><strong>orbit<span>desk</span></strong><small>SUPPORT WORKSPACE</small></div></div>
+        <div className="brand"><div className="brand-mark"><MessageSquareText size={21} /></div><div><strong>Smart<span>Support</span></strong><small>A SUPPORT WORKSPACE</small></div></div>
         <div className="side-label">WORKSPACE</div>
         <div className="side-link active"><Inbox size={18} /> Inbox <span className="side-count">{counts.new}</span></div>
         <div className="side-link muted"><Activity size={18} /> Activity</div>
