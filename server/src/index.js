@@ -26,6 +26,13 @@ app.get("/api/health", async (_req, res) => {
   }
 });
 
+app.get("/", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "Smart Support & Lead Triage Hub API is running 🚀"
+  });
+});
+
 app.use("/api/inquiries", inquiriesRouter);
 
 app.use((req, res) => res.status(404).json({ error: `Route not found: ${req.method} ${req.path}` }));
